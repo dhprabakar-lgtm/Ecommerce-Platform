@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/InternalApiGateway/InternalApiGateway.csproj" />
+  </Folder>
+  <Folder Name="/src/BuildingBlocks/">
+    <Project Path="src/BuildingBlocks/Core/Core.csproj" />
+    <Project Path="src/BuildingBlocks/EventBus/EventBus.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/">
+    <Project Path="src/Services/CatLog.Api/CatLog.Api.csproj" />
+    <Project Path="src/Services/Fulfilment.Api/Fulfilment.Api.csproj" />
+    <Project Path="src/Services/Orders.Api/Orders.Api.csproj" />
+    <Project Path="src/Services/Payments.Api/Payments.Api.csproj" />
+  </Folder>
+</Solution>
