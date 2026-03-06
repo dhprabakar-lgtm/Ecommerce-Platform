@@ -7,6 +7,7 @@ using Payments.Api.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
+// 
 builder.Services.AddDbContext<PaymentDbContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("PaymentDb")));
 
